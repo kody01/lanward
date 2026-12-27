@@ -1,0 +1,84 @@
+{
+  "network": {
+    "name": "Home_WiFi_2.4G (After Cleanup)",
+    "subnet": "192.168.0.0/24",
+    "gateway": "192.168.0.1",
+    "encryption": "WPA3-Personal",
+    "dns": "1.1.1.1 (DoH)",
+    "scannedAt": "2026-12-22T19:40:00Z"
+  },
+  "devices": [
+    {
+      "id": "rtr-2",
+      "name": "ISP Router",
+      "ip": "192.168.0.1",
+      "mac": "C0:56:27:44:21:00",
+      "vendor": "TP-Link",
+      "type": "router",
+      "trusted": true,
+      "latencyMs": 1,
+      "ports": [53, 443],
+      "notes": "Upgraded to HTTPS admin panel and WPA3."
+    },
+    {
+      "id": "pc-2",
+      "name": "Gaming Desktop",
+      "ip": "192.168.0.15",
+      "mac": "70:85:C2:9B:33:E1",
+      "vendor": "MSI",
+      "type": "laptop",
+      "trusted": true,
+      "latencyMs": 2,
+      "ports": [],
+      "notes": "SMB and RDP disabled on the local firewall."
+    },
+    {
+      "id": "iot-2",
+      "name": "DIY Sensor Hub",
+      "ip": "192.168.0.94",
+      "mac": "24:6F:28:5A:C0:12",
+      "vendor": "Espressif",
+      "type": "iot",
+      "trusted": true,
+      "latencyMs": 18,
+      "ports": [443],
+      "notes": "Switched to TLS-protected dashboard."
+    },
+    {
+      "id": "phn-3",
+      "name": "Phone (Main)",
+      "ip": "192.168.0.41",
+      "mac": "66:A1:2C:55:D9:10",
+      "vendor": "Samsung",
+      "type": "phone",
+      "trusted": true,
+      "latencyMs": 11,
+      "ports": [],
+      "notes": "No inbound ports detected."
+    },
+    {
+      "id": "prt-2",
+      "name": "Office LaserJet",
+      "ip": "192.168.0.60",
+      "mac": "00:1E:0B:91:22:45",
+      "vendor": "HP",
+      "type": "printer",
+      "trusted": true,
+      "latencyMs": 5,
+      "ports": [631],
+      "notes": "Legacy HTTP and JetDirect disabled."
+    },
+    {
+      "id": "new-guest-1",
+      "name": "New Smart Plug",
+      "ip": "192.168.0.183",
+      "mac": "A2:44:7C:19:08:EE",
+      "vendor": "Randomized MAC",
+      "type": "iot",
+      "trusted": false,
+      "latencyMs": 26,
+      "ports": [80],
+      "notes": "New device detected after cleanup — verify before trusting."
+    }
+  ]
+}
